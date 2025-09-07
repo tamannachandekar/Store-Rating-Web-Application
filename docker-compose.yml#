@@ -1,0 +1,17 @@
+# Store Rating Web Application
+
+A full-stack web app where users can rate stores (1–5 stars).  
+Supports **Admin**, **User**, and **Store Owner** roles.
+
+---
+
+## 🚀 Tech Stack
+- **Backend**: Node.js (Express), MySQL
+- **Frontend**: React (Vite/CRA), Axios, React Router
+- **Database**: MySQL
+- **Authentication**: JWT
+- **Optional**: Docker & docker-compose
+
+---
+
+## 📂 Project Structure
